@@ -1,0 +1,7 @@
+nameFirst,nameLast,nameInitials,sex,language,phoneNumber,email,CURRENCY,salaryAmount,accountNumber,bankId,bankName
+Alice,Johnson,AJ,F,EN,+1234567001,alice.johnson@example.com,USD,75000,ACC001,BNK001,Bank of America
+Bob,Smith,BS,M,EN,+1234567002,bob.smith@example.com,USD,82000,ACC002,BNK001,Bank of America
+Carlos,Martinez,CM,M,ES,+34987000001,carlos.m@example.com,EUR,68000,ACC003,BNK002,Banco Santander
+Priya,Sharma,PS,F,HI,+919876000001,priya.s@example.in,INR,5500000,ACC004,BNK003,State Bank of India
+David,Brown,DB,M,EN,+447700000001,david.b@example.co.uk,GBP,62000,ACC005,BNK004,Barclays
+Fatima,Al-Hassan,FH,F,AR,+971501000001,fatima.h@example.ae,AED,220000,ACC006,BNK005,Emirates NBD

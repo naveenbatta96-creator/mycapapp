@@ -1,0 +1,6 @@
+NODE_KEY,BP_ROLE,EMAIL_ADDRESS,PHONE_NUMBER,FAX_NUMBER,WEB_ADDRESS,ADDRESS_GUID_NODE_KEY,BP_ID,COMPANY_NAME
+2bedfeb4-d28c-42fe-989d-bc72eb2e139b,01,alice@example.com,+1234567890,+1234567891,www.alicecorp.com,8f829a03-ba23-47f5-8bcc-0b910e3fdd7f,BP001,Alice Corp
+326fd43e-908c-457f-8a9b-1e3db8a0239f,02,carlos@example.com,+34987654321,+34987654322,www.carlosgroup.es,a5d9f5dd-1d6b-400f-bdf6-41a90f750902,BP002,Carlos Group
+e03aa8d0-0500-4cf4-8cc9-52ca6590de44,01,priya@example.in,+919876543210,+919876543211,www.priyatech.in,b1ba71bf-c913-4501-9b6a-ae5e72f4de03,BP003,Priya Tech
+aa799d2c-e736-47e9-b038-3f4893d8caed,03,david@example.co.uk,+447700900123,+447700900124,www.davidltd.co.uk,,BP004,David Ltd
+b4e0ebe6-8eff-41e3-bbd1-af9d83988618,02,fatima@example.ae,+971501234567,+971501234568,www.fatimatrading.ae,,BP005,Fatima Trading

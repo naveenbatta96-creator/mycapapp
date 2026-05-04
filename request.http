@@ -1,0 +1,30 @@
+@baseUrl = https://port4004-workspaces-ws-b9g64.us10.trial.applicationstudio.cloud.sap/odata/v4/myservice/employees
+### Get all Employees
+GET {{baseUrl}}/employees
+
+
+####
+GET http://localhost:4004/odata/v4/myservice/employees
+
+
+###
+POST http://localhost:4004/odata/v4/myservice/employees
+Content-Type: application/json
+
+{
+ "nameFirst": "Naveen",
+    "nameLast": "Batta",
+    "nameInitials": "NB",
+    "sex": "M"
+    
+}
+
+####
+PATCH http://localhost:4004/odata/v4/myservice/employees
+Content-Type: application/json
+
+{
+    "salaryAmount": 1000000,
+    "CURRENCY": "USD"
+    
+}
